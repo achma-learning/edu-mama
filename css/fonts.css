@@ -1,0 +1,4 @@
+/* Readex Pro (licence OFL, voir fonts/OFL.txt) : dessinée pour faciliter la lecture, latin et arabe. */
+@font-face { font-family: 'Readex Pro'; font-weight: 160 700; font-display: swap; src: url('../fonts/readex-pro-arabic-wght-normal.woff2') format('woff2'); unicode-range: U+600-6FF, U+750-77F, U+FB50-FDFF, U+FE70-FEFF; }
+@font-face { font-family: 'Readex Pro'; font-weight: 160 700; font-display: swap; src: url('../fonts/readex-pro-latin-ext-wght-normal.woff2') format('woff2'); unicode-range: U+100-24F, U+1E00-1EFF; }
+@font-face { font-family: 'Readex Pro'; font-weight: 160 700; font-display: swap; src: url('../fonts/readex-pro-latin-wght-normal.woff2') format('woff2'); unicode-range: U+0-FF, U+152-153, U+2000-206F, U+20AC, U+2122, U+2190-2193, U+2212; }
